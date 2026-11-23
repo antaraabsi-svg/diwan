@@ -204,7 +204,7 @@ const CONFIG={
   ORG_AR:"ديوان قطاع الشباب والرياضة",
   ORG_FR:"Diwan du secteur Jeunesse et Sports",
   ORG_EN:"Diwan of the Youth and Sports Sector",
-  GROUP_URL:"https://www.facebook.com/groups/2774742762636930/",
+  GROUP_URL:"https://www.facebook.com/groups/www.diwan.js1236",
   QR_URL:"",   // رابط رمز QR على الصورة (فارغ = رابط المجموعة). ضع رابط موقعك إن أردت
   HASHTAGS:["#ديوان_قطاع_الشباب_والرياضة","#شباب_الجزائر","#الجزائر_أولاً"],
 };
@@ -529,6 +529,7 @@ $("tpls").onclick=e=>{const c=e.target.closest(".tpl");if(!c)return;tpl=+c.datas
   document.querySelectorAll(".tpl").forEach(x=>x.classList.toggle("on",x===c));draw()};
 
 function go(n){
+  if(n===3){const bo=brandOn();$("openGroup").classList.toggle("hidden",bo);const cs=document.querySelector('[data-i="c3sub"]');if(cs)cs.textContent=bo?({ar:"صورتك جاهزة للمشاركة.",fr:"Votre image est prête à être partagée.",en:"Your image is ready to be shared."}[lang]||t("c3sub")):t("c3sub")}
   ["s1","s2","s3"].forEach((id,i)=>$(id).classList.toggle("hidden",i+1!==n));
   document.querySelectorAll(".step").forEach(s=>{const k=+s.dataset.s;s.classList.toggle("active",k===n);s.classList.toggle("done",k<n);
     s.querySelector(".dot").textContent=k<n?"✓":k});
@@ -1404,9 +1405,9 @@ $("share").onclick=async()=>{
   const file=new File([blob],"diwan.jpg",{type:"image/jpeg"});
   try{await navigator.clipboard.writeText(curCap())}catch(e){}
   if(navigator.canShare&&navigator.canShare({files:[file]})){
-    try{await navigator.share({files:[file],text:curCap()});say(t("msgShare"));return}catch(e){if(e.name==="AbortError")return}
+    try{await navigator.share({files:[file],text:curCap()});say(brandOn()?t("msgDl"):t("msgShare"));return}catch(e){if(e.name==="AbortError")return}
   }
-  download();window.open(CONFIG.GROUP_URL,"_blank");say(t("msgFb"));
+  download();if(brandOn()){say(t("msgDl"));return}window.open(CONFIG.GROUP_URL,"_blank");say(t("msgFb"));
 };
 
 $("back2").onclick=()=>go(2);
