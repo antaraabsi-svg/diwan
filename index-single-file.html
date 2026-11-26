@@ -276,9 +276,9 @@ const TPLS=[
  {id:"paper",n:{ar:"طبقات الوطن",fr:"Strates",en:"Paper Layers"},bg:"paper",shape:"circle",ring:[[40,"#ffffff"],[10,"#0b6a32"]],
   head:"#ffffff",hshadow:1,sub:"#31453a",badge:"#d21034",orn:"#d21034",sw:"linear-gradient(135deg,#06451f,#fbf7ee 55%,#d21034)",dv:"#ffffff",
   plate:{fill:["#0d7a3b","#06451f"],border:[4,"#ffffff"],tx:"#ffffff"},pill:{fill:["#e8203f","#b80d2c"],tx:"#ffffff"}},
- {id:"nov",n:{ar:"ذكرى أول نوفمبر",fr:"1er Novembre",en:"1st November"},bg:"nov",shape:"circle",ring:[[42,"#d21034"],[28,"#ffffff"],[12,"#d21034"]],glow:"#2fbf71",
-  head:"#ffffff",hshadow:1,sub:"#cfeedd",badge:"#d21034",orn:"#ffffff",sw:"linear-gradient(90deg,#064a24 60%,#d21034 60%)",
-  plate:{fill:["#fdfcf8","#eadfc4"],border:[5,"#d21034"],tx:"#0b5d2e"},pill:{fill:["#e8203f","#b80d2c"],tx:"#ffffff"},
+ {id:"nov",n:{ar:"ذكرى أول نوفمبر",fr:"1er Novembre",en:"1st November"},bg:"nov",shape:"arch",ring:[[34,"#d21034"],[10,"#ffffff"],[10,"#f5d878"]],glow:"#ff3b5c",
+  head:"#ffffff",hshadow:1,sub:"#ffd9df",badge:"#d21034",orn:"#f5d878",sw:"linear-gradient(#020a18,#0a4a2a 70%,#d21034)",
+  plate:{fill:["#d21034","#8f0a24"],border:[4,"#f5d878"],tx:"#ffffff"},pill:{fill:["#ffffff","#f3e9cc"],tx:"#8f0a24"},
   tag:{ar:"ذكرى أول نوفمبر 1954",fr:"Anniversaire du 1er Novembre 1954",en:"1st November 1954 anniversary"}},
  {id:"sunrise",n:{ar:"شروق الشباب",fr:"Aube jeunesse",en:"Youth Sunrise"},bg:"sunrise",shape:"round",ring:[[36,"#ffffff"],[12,"#ffe066"]],glow:"#fff3b0",
   head:"#ffffff",hshadow:1,sub:"#fff0f7",badge:"#22d3ee",orn:"#ffffff",sw:"linear-gradient(#ffd23f,#ff3d7f 60%,#6d28d9)",
@@ -304,10 +304,18 @@ const TPLS=[
  {id:"med",n:{ar:"زرقة المتوسط",fr:"Méditerranée",en:"Mediterranean"},bg:"med",shape:"circle",ring:[[34,"#ffffff"],[12,"#7fe3ff"]],glow:"#7fe3ff",
   head:"#ffffff",hshadow:1,sub:"#e1f6ff",badge:"#ff7a3d",orn:"#ffffff",sw:"linear-gradient(#0a3a8c,#1491d4 55%,#27d3c3)",
   plate:{fill:["#ffffff","#e4f7ff"],border:[5,"#7fe3ff"],tx:"#0a3a8c"},pill:{fill:["#ff9a5a","#ff6a3d"],tx:"#ffffff"}},
- {id:"jul5",n:{ar:"5 جويلية",fr:"5 Juillet",en:"5 July"},bg:"jul5",shape:"circle",ring:[[42,"#ffffff"],[26,"#d21034"],[10,"#ffffff"]],glow:"#7dffb2",
-  head:"#ffffff",hshadow:1,sub:"#d9f5e3",badge:"#d21034",orn:"#ffffff",sw:"linear-gradient(135deg,#064a24,#ffffff 55%,#d21034)",
-  plate:{fill:["#ffffff","#eaf5ee"],border:[5,"#d21034"],tx:"#0b5d2e"},pill:{fill:["#e8203f","#b80d2c"],tx:"#ffffff"},
+ {id:"jul5",n:{ar:"5 جويلية",fr:"5 Juillet",en:"5 July"},bg:"jul5",shape:"round",light:1,ring:[[36,"#0b6a32"],[12,"#ffffff"],[8,"#d21034"]],dv:"#0b6a32",
+  head:"#0b5d2e",sub:"#3d5a47",badge:"#d21034",orn:"#d21034",sw:"linear-gradient(135deg,#ffffff,#0b6a32 55%,#d21034)",
+  plate:{fill:["#12843f","#08471f"],border:[4,"#d21034"],tx:"#ffffff"},pill:{fill:["#ee2a48","#ac0c28"],tx:"#ffffff"},
   tag:{ar:"ذكرى الاستقلال 5 جويلية 1962",fr:"Fête de l'indépendance · 5 juillet 1962",en:"Independence Day · 5 July 1962"}},
+ {id:"raya",n:{ar:"الراية",fr:"Emblème",en:"The Flag"},bg:"raya",shape:"circle",ring:[[34,"#d21034"],[12,"#ffffff"],[8,"#0b6a32"]],glow:"#ffffff",
+  head:"#ffffff",hshadow:1,sub:"#e8f6ee",badge:"#d21034",orn:"#ffffff",sw:"linear-gradient(90deg,#0b7a3b 50%,#ffffff 50%)",
+  plate:{fill:["#ffffff","#eef3ee"],border:[5,"#d21034"],tx:"#0b5d2e"},pill:{fill:["#ee2a48","#ac0c28"],tx:"#ffffff"},
+  tag:{ar:"أحب وطني الجزائر",fr:"J'aime mon pays, l'Algérie",en:"I love my country, Algeria"}},
+ {id:"qalbi",n:{ar:"قلبي جزائري",fr:"Mon cœur algérien",en:"Algerian Heart"},bg:"qalbi",shape:"heart",light:1,ring:[[30,"#d21034"],[12,"#ffffff"],[8,"#0b6a32"]],dv:"#d21034",
+  head:"#9b0f2c",sub:"#7a3b45",badge:"#0b6a32",orn:"#d21034",sw:"linear-gradient(135deg,#fffaf5,#ff6b81 55%,#0b6a32)",
+  plate:{fill:["#e8203f","#a10e29"],border:[4,"#ffffff"],tx:"#ffffff"},pill:{fill:["#12843f","#08471f"],tx:"#ffffff"},
+  tag:{ar:"قلبي جزائري",fr:"Mon cœur est algérien",en:"My heart is Algerian"}},
  {id:"ramadan",n:{ar:"رمضان كريم",fr:"Ramadan",en:"Ramadan"},bg:"ramadan",shape:"arch",ring:[[36,"gold"],[12,"#fff4c9"],[7,"gold"]],glow:"#ffd37a",
   head:"#ffffff",hshadow:1,sub:"#ece4ff",badge:"#e6b93c",orn:"#ffd37a",sw:"linear-gradient(#0b1240,#2a1470 60%,#ffd37a)",
   plate:{fill:["#1b1160","#0d0838"],border:[4,"gold"],tx:"#ffe9b0"},pill:{fill:"gold",tx:"#2b1e00"},
@@ -712,12 +720,19 @@ paper(){ctx.fillStyle=gl([[0,"#fbf7ee"],[1,"#efe6d0"]],0,0,0,H);ctx.fillRect(0,0
   const q=(r,col)=>paperLayer(()=>{ctx.moveTo(0,H);ctx.lineTo(0,H-r);ctx.arc(0,H,r,-Math.PI/2,0);ctx.closePath()},col);q(330,"#d21034");q(262,"#ffffff");q(196,"#0b6a32");
   const q2=(r,col)=>paperLayer(()=>{ctx.moveTo(W,H);ctx.lineTo(W,H-r);ctx.arc(W,H,r,-Math.PI/2,Math.PI,true);ctx.closePath()},col);q2(330,"#0b6a32");q2(262,"#ffffff");q2(196,"#d21034");
   crescent(AR?960:120,640,80,rgba("#0b5d2e",.1));grain(.05)},
-nov(){ctx.fillStyle=gl([[0,"#021a0d"],[.5,"#073d1f"],[1,"#0d5c2e"]],0,0,0,H);ctx.fillRect(0,0,W,H);islamic("#ffffff",.05,140,2);glow(540,650,760,"#2fbf71",.34);
-  crescent(AR?830:250,700,440,rgba("#d21034",.3));
-  ctx.fillStyle=rgba("#ffffff",.06);ctx.beginPath();ctx.moveTo(0,1000);ctx.lineTo(W,640);ctx.lineTo(W,820);ctx.lineTo(0,1180);ctx.fill();
-  const r=mulberry(3);for(let i=0;i<18;i++){ctx.fillStyle=rgba(i%2?"#ffffff":"#f5d878",.15+r()*.3);star(r()*W,r()*H,8+r()*12,3+r()*4,5);ctx.fill()}
-  ctx.fillStyle=rgba("#d21034",.95);ctx.beginPath();ctx.moveTo(0,1230);ctx.bezierCurveTo(300,1130,700,1330,W,1200);ctx.lineTo(W,H);ctx.lineTo(0,H);ctx.fill();
-  ctx.fillStyle=rgba("#ffffff",.96);ctx.beginPath();ctx.moveTo(0,1290);ctx.bezierCurveTo(300,1190,700,1390,W,1260);ctx.lineTo(W,H);ctx.lineTo(0,H);ctx.fill();vignette(.35);grain(.06)},
+nov(){ctx.fillStyle=gl([[0,"#020a18"],[.42,"#06281d"],[.78,"#0a4a2a"],[1,"#052414"]],0,0,0,H);ctx.fillRect(0,0,W,H);
+  stars(31,120,0,760,"#ffffff");stars(32,40,0,760,"#f5d878");
+  glow(540,1020,820,"#d21034",.55);glow(540,980,520,"#ff8a3d",.28);glow(AR?880:200,250,420,"#d21034",.35);
+  ctx.save();ctx.lineWidth=2;for(let i=0;i<9;i++){ctx.strokeStyle=rgba("#ffffff",.05+(i%2)*.035);ctx.beginPath();ctx.arc(540,545,470+i*62,0,7);ctx.stroke()}ctx.restore();
+  rays(540,545,44,"#d21034",.12);
+  ctx.save();sh("rgba(210,16,52,.9)",50,0);crescent(AR?880:200,250,150,"#d21034");ctx.restore();crescent(AR?880:200,250,150,"#ff3b5c",true);
+  const ridge=(y,amp,col,seed)=>{const r=mulberry(seed);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(-10,H);ctx.lineTo(-10,y);let x=-10,up=0;
+    while(x<W+80){const w=60+r()*90;up=!up;ctx.lineTo(x+w*.5,y-(up?amp*(.4+r()*.6):-amp*.15*r()));ctx.lineTo(x+w,y-amp*.12*r());x+=w}
+    ctx.lineTo(W+10,H);ctx.closePath();ctx.fill()};
+  ridge(760,230,"#17783f",5);ridge(860,230,"#0f5a31",6);ridge(960,200,"#08381f",7);ridge(1070,150,"#031a0f",8);
+  ctx.fillStyle=gl([[0,"rgba(245,216,120,0)"],[1,"rgba(245,216,120,.9)"]],0,1215,0,1235);ctx.fillRect(0,1228,W,3);
+  ctx.fillStyle="#031a0f";ctx.fillRect(0,1230,W,H);
+  [[80,1160],[1000,1150],[540,1215]].forEach(p=>twinkle(p[0],p[1],20,"#f5d878",.9));vignette(.4);grain(.07)},
 sunrise(){ctx.fillStyle=gl([[0,"#ff9a2e"],[.35,"#ff5a5f"],[.72,"#d6338a"],[1,"#5b21b6"]],0,0,0,H);ctx.fillRect(0,0,W,H);
   rays(540,640,36,"#ffffff",.24);glow(540,640,680,"#fff3b0",.75);
   ctx.save();ctx.lineCap="round";[[260,"rgba(255,255,255,.4)"],[190,"rgba(255,255,255,.28)"]].forEach(([o,c],i)=>{ctx.strokeStyle=c;ctx.lineWidth=12-i*4;ctx.beginPath();ctx.moveTo(-20,o+i*60);ctx.bezierCurveTo(300,o-120,700,o+260,W+20,o-40+i*50);ctx.stroke()});ctx.restore();
@@ -755,16 +770,38 @@ dz(){const g1=ctx.createLinearGradient(0,0,540,H);g1.addColorStop(0,"#0f8a44");g
   const g2=ctx.createLinearGradient(540,0,W,H);g2.addColorStop(0,"#ffffff");g2.addColorStop(1,"#e3ece6");ctx.fillStyle=g2;ctx.fillRect(540,0,540,H);
   const sg=ctx.createLinearGradient(440,0,640,0);sg.addColorStop(0,"rgba(0,0,0,0)");sg.addColorStop(.5,"rgba(0,0,0,.14)");sg.addColorStop(1,"rgba(0,0,0,0)");ctx.fillStyle=sg;ctx.fillRect(440,0,200,H);
   glow(120,300,520,"#37d27a",.3);glow(980,1000,560,"#d8e6dc",.5);vignette(.25);grain(.05)},
-jul5(){ctx.fillStyle=gl([[0,"#03361a"],[.55,"#0a6b34"],[1,"#052b17"]],0,0,0,H);ctx.fillRect(0,0,W,H);
-  glow(540,420,760,"#2fbf71",.4);
-  ctx.save();ctx.fillStyle="rgba(255,255,255,.07)";ctx.beginPath();ctx.moveTo(0,880);ctx.lineTo(W,420);ctx.lineTo(W,560);ctx.lineTo(0,1040);ctx.closePath();ctx.fill();ctx.restore();
-  crescent(AR?830:250,700,430,rgba("#d21034",.22));
-  const r=mulberry(5),cols=["#ffffff","#ffd23f","#ff5a5a","#7dffb2"];
-  [[120,360,70],[960,330,84],[90,820,60],[990,880,70],[540,150,56],[130,1120,50],[960,1130,56]].forEach((b,i)=>{
-    ctx.save();ctx.strokeStyle=rgba(cols[i%4],.8);ctx.fillStyle=rgba(cols[i%4],.9);ctx.lineWidth=3;ctx.lineCap="round";
-    for(let k=0;k<16;k++){const a=k*Math.PI/8,r0=b[2]*.35,r1=b[2]*(.8+(k%2)*.25);ctx.beginPath();ctx.moveTo(b[0]+Math.cos(a)*r0,b[1]+Math.sin(a)*r0);ctx.lineTo(b[0]+Math.cos(a)*r1,b[1]+Math.sin(a)*r1);ctx.stroke();ctx.beginPath();ctx.arc(b[0]+Math.cos(a)*r1*1.08,b[1]+Math.sin(a)*r1*1.08,3.2,0,7);ctx.fill()}
-    ctx.restore()});
-  confetti(r,["#ffffff","#d21034","#ffd23f"],70);stars(8,60,0,H,"#ffffff");vignette(.32);grain(.06)},
+jul5(){ctx.fillStyle=gl([[0,"#fffef9"],[.55,"#f4fbf6"],[1,"#dff2e6"]],0,0,0,H);ctx.fillRect(0,0,W,H);
+  ctx.save();const n=36;for(let i=0;i<n;i+=2){const a0=i*2*Math.PI/n,a1=(i+1)*2*Math.PI/n;ctx.fillStyle=rgba("#0b6a32",.07);ctx.beginPath();ctx.moveTo(540,545);ctx.arc(540,545,1700,a0,a1);ctx.closePath();ctx.fill()}ctx.restore();
+  glow(540,545,620,"#ffffff",.8);
+  const bunting=(y0,sag,off)=>{ctx.save();ctx.strokeStyle="rgba(60,60,60,.45)";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(-10,y0);ctx.quadraticCurveTo(540,y0+sag*2,W+10,y0);ctx.stroke();
+    const cols=["#0b6a32","#ffffff","#d21034"];for(let i=0;i<=14;i++){const t=i/14,x=-10+t*(W+20),y=(1-t)*(1-t)*y0+2*t*(1-t)*(y0+sag*2)+t*t*y0;ctx.save();ctx.translate(x,y);ctx.rotate((t-.5)*.5);
+      ctx.fillStyle=cols[(i+off)%3];sh("rgba(0,0,0,.22)",8,3);ctx.beginPath();ctx.moveTo(-26,0);ctx.lineTo(26,0);ctx.lineTo(0,78);ctx.closePath();ctx.fill();
+      ctx.shadowColor="transparent";if(cols[(i+off)%3]==="#ffffff"){ctx.strokeStyle="rgba(0,0,0,.12)";ctx.lineWidth=2;ctx.stroke()}ctx.restore()}ctx.restore()};
+  bunting(165,150,0);
+  const cols=["#d21034","#0b6a32","#f2b705","#d21034"];
+  [[110,430,95],[975,400,110],[100,880,80],[985,900,92],[540,190,0],[210,1150,66],[880,1130,72]].forEach((b,i)=>{if(!b[2])return;
+    ctx.save();ctx.strokeStyle=rgba(cols[i%4],.9);ctx.fillStyle=rgba(cols[i%4],.95);ctx.lineWidth=4;ctx.lineCap="round";
+    for(let k=0;k<20;k++){const a=k*Math.PI/10,r0=b[2]*.3,r1=b[2]*(.8+(k%2)*.3);ctx.beginPath();ctx.moveTo(b[0]+Math.cos(a)*r0,b[1]+Math.sin(a)*r0);ctx.lineTo(b[0]+Math.cos(a)*r1,b[1]+Math.sin(a)*r1);ctx.stroke();ctx.beginPath();ctx.arc(b[0]+Math.cos(a)*r1*1.1,b[1]+Math.sin(a)*r1*1.1,4,0,7);ctx.fill()}ctx.restore()});
+  const r=mulberry(9),cc=["#0b6a32","#d21034","#f2b705","#ffffff","#0b6a32"];
+  for(let i=0;i<90;i++){const x=r()*W,y=r()*H;ctx.save();ctx.translate(x,y);ctx.rotate(r()*6.28);ctx.fillStyle=rgba(cc[i%5],.75);ctx.fillRect(-7,-3,14,6);if(cc[i%5]==="#ffffff"){ctx.strokeStyle="rgba(0,0,0,.15)";ctx.strokeRect(-7,-3,14,6)}ctx.restore()}
+  ctx.fillStyle=gl([[0,"#0b6a32"],[1,"#06451f"]],0,1250,0,H);ctx.fillRect(0,1250,W,100);ctx.fillStyle="#d21034";ctx.fillRect(0,1246,W,6);
+  vignette(.1);grain(.04)},
+raya(){ctx.fillStyle=gl([[0,"#0b7a3b"],[1,"#06451f"]],0,0,0,H);ctx.fillRect(0,0,W,H);
+  ctx.fillStyle=gl([[0,"#ffffff"],[1,"#e9efe9"]],540,0,540,H);ctx.fillRect(540,0,W,H);
+  ctx.save();for(let i=0;i<22;i++){const x0=-80+i*70,al=.06+(i%3)*.035;ctx.lineCap="round";
+    ctx.strokeStyle=rgba(i%2?"#000000":"#ffffff",al);ctx.lineWidth=44+(i%4)*10;ctx.beginPath();ctx.moveTo(x0,-20);ctx.bezierCurveTo(x0+70,H*.3,x0-70,H*.68,x0+20,H+20);ctx.stroke()}ctx.restore();
+  glow(300,420,520,"#3fe08a",.25);glow(820,820,520,"#ffffff",.5);
+  ctx.save();sh("rgba(0,0,0,.45)",60,12);crescent(540,545,560,"#d21034",false);ctx.restore();crescent(540,545,560,"#d21034",false);
+  ctx.save();sh("rgba(0,0,0,.4)",30,8);ctx.fillStyle="#d21034";star(AR?712:712,545,190,76,5,-Math.PI/2+.25);ctx.fill();ctx.restore();
+  ctx.fillStyle=lin(["rgba(0,0,0,0)","rgba(0,0,0,.28)"],0,880,0,H);ctx.fillRect(0,880,W,H);vignette(.3);grain(.05)},
+qalbi(){ctx.fillStyle=gl([[0,"#fffaf5"],[.5,"#ffeee8"],[1,"#ffe0dc"]],0,0,0,H);ctx.fillRect(0,0,W,H);
+  glow(150,200,600,"#ff6b81",.28);glow(940,1000,700,"#2fbf71",.26);glow(540,640,640,"#ffffff",.8);
+  const hp=(cx,cy,k)=>{ctx.beginPath();ctx.moveTo(cx,cy+k*.9);ctx.bezierCurveTo(cx-k*.15,cy+k*.75,cx-k,cy+k*.3,cx-k,cy-k*.25);ctx.bezierCurveTo(cx-k,cy-k*.8,cx-k*.2,cy-k*.9,cx,cy-k*.45);ctx.bezierCurveTo(cx+k*.2,cy-k*.9,cx+k,cy-k*.8,cx+k,cy-k*.25);ctx.bezierCurveTo(cx+k,cy+k*.3,cx+k*.15,cy+k*.75,cx,cy+k*.9);ctx.closePath()};
+  const r=mulberry(21),cc=["#d21034","#0b6a32","#ff6b81","#d21034","#2fbf71"];
+  for(let i=0;i<30;i++){const x=r()*W,y=r()*H,k=18+r()*46,c=cc[i%5];ctx.save();ctx.translate(x,y);ctx.rotate((r()-.5)*.8);ctx.translate(-x,-y);ctx.fillStyle=rgba(c,.10+r()*.16);hp(x,y,k);ctx.fill();ctx.restore()}
+  ctx.save();ctx.strokeStyle=rgba("#d21034",.16);ctx.lineWidth=3;for(let i=0;i<4;i++){hp(540,560,520+i*70);ctx.stroke()}ctx.restore();
+  ctx.save();ctx.lineCap="round";[["#0b6a32",0],["#ffffff",11],["#d21034",22]].forEach(([c,o])=>{sh("rgba(0,0,0,.2)",10,3);ctx.strokeStyle=c;ctx.lineWidth=11;ctx.beginPath();ctx.moveTo(-20,1254-o);ctx.bezierCurveTo(300,1236-o,700,1268-o,W+20,1250-o);ctx.stroke()});ctx.restore();
+  [[110,380,20],[980,300,24],[960,860,18],[90,900,22]].forEach(p=>twinkle(p[0],p[1],p[2],"#ffb4c0",.9));vignette(.12);grain(.04)},
 ramadan(){ctx.fillStyle=gl([[0,"#0b1240"],[.55,"#2a1470"],[1,"#12082e"]],0,0,0,H);ctx.fillRect(0,0,W,H);
   glow(AR?840:240,430,640,"#ffd37a",.32);glow(540,1200,700,"#8b5cf6",.35);
   crescent(AR?860:220,440,210,rgba("#ffe9b0",.9));stars(21,110,0,H,"#ffffff");
@@ -1347,7 +1384,7 @@ function scene(c,ti,sc){
 }
 function draw(){mainCtx.setTransform(1,0,0,1,0,0);scene(mainCtx,tpl,1);$("txtGradRow").classList.toggle("hidden",TPLS[tpl].layout!=="art");$("shapeRow").classList.toggle("hidden",!!TPLS[tpl].layout&&TPLS[tpl].layout!=="ribbon");if(_shTpl!==tpl){_shTpl=tpl;buildShapes()}}
 let tcat="all";
-const CATS={nat:["dawn","nov","jul5","zellij","med","posterN","artHob","artJaz","artWatan","plFire","plRib","plMap","plMoon"],spo:["stadium","track","volunteer","sunrise","bSport","bChamp","bDiag","bStadium"],art:["polA","polB","ribG","ribB","artHob","artJaz","artWatan","plFire","plRib","plMap","plMoon"],mod:["pearl","cosmos","bStreet","bMag","bDiag","bPop","bRetro","bFilm","bGame","aurora","royal","sahara","neon","paper","luxe","skyline","ramadan","clean","tech","eco","posterG"]};
+const CATS={nat:["dawn","nov","jul5","raya","qalbi","zellij","med","posterN","artHob","artJaz","artWatan","plFire","plRib","plMap","plMoon"],spo:["stadium","track","volunteer","sunrise","bSport","bChamp","bDiag","bStadium"],art:["polA","polB","ribG","ribB","artHob","artJaz","artWatan","plFire","plRib","plMap","plMoon"],mod:["pearl","cosmos","bStreet","bMag","bDiag","bPop","bRetro","bFilm","bGame","aurora","royal","sahara","neon","paper","luxe","skyline","ramadan","clean","tech","eco","posterG"]};
 function applyCat(){document.querySelectorAll("#tpls .tpl").forEach(e=>{const id=TPLS[+e.dataset.i].id;e.style.display=(tcat==="all"||(CATS[tcat]||[]).includes(id))?"":"none"})}
 $("tplCats").onclick=e=>{const c=e.target.closest(".chip");if(!c)return;tcat=c.dataset.k;document.querySelectorAll("#tplCats .chip").forEach(x=>x.classList.toggle("on",x===c));applyCat();const on=document.querySelector("#tpls .tpl.on");if(on&&on.style.display==="none"){const f=[...document.querySelectorAll("#tpls .tpl")].find(x=>x.style.display!=="none");if(f)f.click()}};
 let _thT=0;
